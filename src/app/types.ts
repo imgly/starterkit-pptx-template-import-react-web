@@ -5,12 +5,7 @@ import type { Configuration } from '@cesdk/cesdk-js';
 import type { LogMessage } from '@imgly/pptx-importer';
 
 export type ProcessingStatus =
-  | 'idle'
-  | 'init'
-  | 'fetching'
-  | 'processing'
-  | 'done'
-  | 'error';
+  'idle' | 'init' | 'fetching' | 'processing' | 'done' | 'error';
 
 export interface ExampleFile {
   name: string;
